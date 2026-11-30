@@ -7,16 +7,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="common.css" />
-    <link rel="stylesheet" href="sections.css" />
+    <meta name="theme-color" content="#1b1925" />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <svg id="starfield" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"></svg>
-    <div class="nebula-layer"></div>
-    <div class="grid-overlay"></div>
+    <canvas id="forest" aria-hidden="true"></canvas>
+    <div class="sky-fallback" aria-hidden="true"></div>
+    <div class="build-tag" id="build-tag" aria-hidden="true" hidden>
+      <span class="build-tag-brick"></span><span id="build-tag-text"></span>
+    </div>
 
     <div class="page">
       <header class="nav">
@@ -35,6 +37,7 @@
           <a href="#talks">Talks</a>
         </nav>
         <div class="nav-cta">
+          <a class="lang-switch" href="ru.html" hreflang="ru" lang="ru" title="Русская версия">RU</a>
           <button class="btn btn-ghost" onclick="window.print()" type="button">
             Download CV
           </button>
@@ -79,9 +82,6 @@
               <div class="avatar">
                 <img src="photo.jpg" alt="Artyom Arutyunyan" />
               </div>
-              <div class="orbit-ring orbit-ring-1"></div>
-              <div class="orbit-ring orbit-ring-2"></div>
-              <div class="orbit-ring orbit-ring-3"></div>
             </div>
             <div class="profile-body">
               <h2>Artyom Arutyunyan</h2>
@@ -173,9 +173,7 @@
         </div>
       </main>
 
-      <div class="circuit-divider">
-        <img src="circuit-divider-about.svg" alt="" aria-hidden="true" />
-      </div>
+      <div class="forest-gap" aria-hidden="true"></div>
 
       <section class="section" id="about">
         <div class="section-head">
@@ -212,9 +210,7 @@
         </div>
       </section>
 
-      <div class="circuit-divider">
-        <img src="circuit-divider-ai.svg" alt="" aria-hidden="true" />
-      </div>
+      <div class="forest-gap" aria-hidden="true"></div>
 
       <section class="section" id="ai">
         <div class="section-head">
@@ -282,9 +278,7 @@
         </details>
       </section>
 
-      <div class="circuit-divider">
-        <img src="circuit-divider-experience.svg" alt="" aria-hidden="true" />
-      </div>
+      <div class="forest-gap" aria-hidden="true"></div>
 
       <section class="section" id="experience">
         <div class="section-head">
@@ -466,9 +460,7 @@
         </div>
       </section>
 
-      <div class="circuit-divider">
-        <img src="circuit-divider-oss.svg" alt="" aria-hidden="true" />
-      </div>
+      <div class="forest-gap" aria-hidden="true"></div>
 
       <section class="section" id="oss">
         <div class="section-head">
@@ -545,9 +537,7 @@
         </div>
       </section>
 
-      <div class="circuit-divider">
-        <img src="circuit-divider-talks.svg" alt="" aria-hidden="true" />
-      </div>
+      <div class="forest-gap" aria-hidden="true"></div>
 
       <section class="section" id="talks">
         <div class="talks-layout">
@@ -642,5 +632,14 @@
       </section>
     </div>
     <script src="main.js" defer></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" src="forest.js"></script>
   </body>
 </html>
