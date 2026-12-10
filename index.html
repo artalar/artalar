@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="common.css" />
@@ -50,128 +50,144 @@
 
       <main class="hero" id="top">
         <div class="hero-copy">
+          <div class="hero-brand">Artyom <span>Arutyunyan</span></div>
           <h1>Tech Lead for complex TypeScript products.</h1>
           <p class="hero-lede">
             TypeScript, Node.js, React, and CSS: I build complex web
             applications with a focus on high-quality UX and best-in-class
             performance. I drive code quality and maintainability through
-            type-safe architecture, linting, and solid test coverage. I build
-            CI/CD pipelines that keep delivery fast and hosting efficient.
+            type-safe architecture, linting, and solid test coverage.
           </p>
-          <div class="hero-metrics">
-            <div class="metric-card">
-              <div class="metric-value">Decade</div>
-              <div class="metric-label">Product engineering</div>
-            </div>
-            <div class="metric-card">
-              <div class="metric-value">Thousands</div>
-              <div class="metric-label">OSS contributions</div>
-            </div>
-            <div class="metric-card">
-              <div class="metric-value">Dozens</div>
-              <div class="metric-label">Successful projects</div>
-            </div>
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              href="https://t.me/artalar"
+              target="_blank"
+              rel="noreferrer"
+              >Book a call</a
+            >
+            <button class="btn btn-ghost" onclick="window.print()" type="button">
+              Download CV
+            </button>
+          </div>
+          <div class="hero-links">
+            <a href="https://t.me/artalar" target="_blank" rel="noreferrer"
+              >Telegram</a
+            >
+            <a href="https://github.com/artalar" target="_blank" rel="noreferrer"
+              >GitHub</a
+            >
+            <a href="https://x.com/artalar" target="_blank" rel="noreferrer"
+              >Twitter</a
+            >
+            <a href="tel:+79208990204">+7 920 899 02 04</a>
           </div>
         </div>
-        <div class="hero-panel">
-          <div class="profile-card">
-            <div class="avatar-wrap">
-              <div class="avatar">
-                <img src="photo.jpg" alt="Artyom Arutyunyan" />
-              </div>
-              <div class="orbit-ring orbit-ring-1"></div>
-              <div class="orbit-ring orbit-ring-2"></div>
-              <div class="orbit-ring orbit-ring-3"></div>
+        <div class="hero-visual">
+          <img src="photo.jpg" alt="Artyom Arutyunyan" />
+          <div class="hero-visual-meta">
+            <div>
+              <strong>Tech Lead · OSS Maintainer</strong>
+              TypeScript Architecture
             </div>
-            <div class="profile-body">
-              <h2>Artyom Arutyunyan</h2>
-              <p class="profile-role">Tech Lead · OSS Maintainer</p>
-              <div class="profile-meta">
-                <div class="meta-row">
-                  <span class="meta-label">Telegram</span>
-                  <span
-                    ><a
-                      href="https://t.me/artalar"
-                      target="_blank"
-                      rel="noreferrer"
-                      >@artalar</a
-                    ></span
-                  >
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Twitter</span>
-                  <span
-                    ><a
-                      href="https://x.com/artalar"
-                      target="_blank"
-                      rel="noreferrer"
-                      >@artalar</a
-                    ></span
-                  >
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">GitHub</span>
-                  <span
-                    ><a
-                      href="https://github.com/artalar"
-                      target="_blank"
-                      rel="noreferrer"
-                      >@artalar</a
-                    ></span
-                  >
-                </div>
-                <div class="meta-row">
-                  <span class="meta-label">Phone</span>
-                  <span><a href="tel:+79208990204">+7 920 899 02 04</a></span>
-                </div>
-              </div>
-            </div>
-            <div class="profile-tags">
-              <span class="tag">TypeScript</span>
-              <span class="tag">Node.js</span>
-              <span class="tag">React</span>
-              <span class="tag">Performance</span>
-              <span class="tag">Architecture</span>
-            </div>
-          </div>
-          <div class="signal-card">
-            <div class="signal-title">Mission Brief</div>
-            <p class="signal-text">
-              Since 2012 I have worked in many different roles: DevOps, product,
-              DevRel, and developer. That range shaped me as a strong
-              independent contributor: I can own work from an empty problem
-              statement through design, build, and production, without losing
-              momentum. I am a strong team player, and I invest in people
-              through mentoring and technical leadership when the work calls for
-              it.
-            </p>
-
-            <ul class="signal-list">
-              <li>
-                <span class="signal-dot"></span>
-                <span
-                  >Lead architecture, performance, and code quality
-                  initiatives.</span
-                >
-              </li>
-              <li>
-                <span class="signal-dot"></span>
-                <span
-                  >Prioritize engineering work using product and delivery
-                  outcomes.</span
-                >
-              </li>
-              <li>
-                <span class="signal-dot"></span>
-                <span
-                  >Mentor engineers and align delivery goals with business
-                  priorities.</span
-                >
-              </li>
-            </ul>
           </div>
         </div>
       </main>
+
+      <div class="metrics-strip">
+        <div class="metric-card">
+          <div class="metric-value">Decade</div>
+          <div class="metric-label">Product engineering</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">Thousands</div>
+          <div class="metric-label">OSS contributions</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">Dozens</div>
+          <div class="metric-label">Successful projects</div>
+        </div>
+      </div>
+
+      <section class="intro-band" aria-label="Mission">
+        <div class="intro-copy">
+          <h2>Mission brief</h2>
+          <p>
+            Since 2012 I have worked in many different roles: DevOps, product,
+            DevRel, and developer. That range shaped me as a strong independent
+            contributor: I can own work from an empty problem statement through
+            design, build, and production, without losing momentum. I am a
+            strong team player, and I invest in people through mentoring and
+            technical leadership when the work calls for it.
+          </p>
+          <ul class="signal-list">
+            <li>
+              <span class="signal-dot"></span>
+              <span
+                >Lead architecture, performance, and code quality
+                initiatives.</span
+              >
+            </li>
+            <li>
+              <span class="signal-dot"></span>
+              <span
+                >Prioritize engineering work using product and delivery
+                outcomes.</span
+              >
+            </li>
+            <li>
+              <span class="signal-dot"></span>
+              <span
+                >Mentor engineers and align delivery goals with business
+                priorities.</span
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="profile-links-panel">
+          <div class="meta-row">
+            <span class="meta-label">Telegram</span>
+            <span
+              ><a
+                href="https://t.me/artalar"
+                target="_blank"
+                rel="noreferrer"
+                >@artalar</a
+              ></span
+            >
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">Twitter</span>
+            <span
+              ><a href="https://x.com/artalar" target="_blank" rel="noreferrer"
+                >@artalar</a
+              ></span
+            >
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">GitHub</span>
+            <span
+              ><a
+                href="https://github.com/artalar"
+                target="_blank"
+                rel="noreferrer"
+                >@artalar</a
+              ></span
+            >
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">Phone</span>
+            <span><a href="tel:+79208990204">+7 920 899 02 04</a></span>
+          </div>
+          <div class="profile-tags">
+            <span class="tag">TypeScript</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">React</span>
+            <span class="tag">Performance</span>
+            <span class="tag">Architecture</span>
+          </div>
+        </div>
+      </section>
 
       <div class="circuit-divider">
         <img src="circuit-divider-about.svg" alt="" aria-hidden="true" />
@@ -290,17 +306,21 @@
         <div class="section-head">
           <h2>Experience across ambitious teams</h2>
           <p class="section-lede">
-            Engineering leader with hands-on delivery across fintech, infra, and
-            product organizations: I supported a banking app with 30K concurrent
-            users, operated a central bare-metal datacenter and 1,000+ remote
-            Cisco/server nodes for a national electronics retailer, launched a
-            mobile banking product as Product Owner, built and led a full-stack
-            gamification platform for enterprise support, and worked as a
-            developer in 3 of the country’s top 4 banks. Alongside extensive
-            freelance frontend work, over the last 7 years I have focused on
-            React, TypeScript, and Node.js — authoring libraries, solving
-            performance and architecture bottlenecks, and leading engineers
-            technically while driving DevRel initiatives.
+            Frontend engineer at the core: for the last 7 years I have focused
+            on React, TypeScript, and Node.js — authoring libraries, solving
+            performance and architecture bottlenecks, driving code quality,
+            type-safe architecture, and UX, and leading engineers technically
+            across fintech, infra, and product organizations, including 3 of
+            the country’s top 4 banks. My infrastructure background — operating
+            a central bare-metal datacenter and 1,000+ remote Cisco/server
+            nodes, and supporting a banking app with 30K concurrent users —
+            taught me how backends really work, so I design frontend
+            architecture with the full system in mind and speak the same
+            language as backend and DevOps teams. My management experience —
+            launching a mobile banking product as Product Owner and leading a
+            full-stack gamification platform — taught me to be autonomous: I
+            take vague problem statements to production, prioritize by
+            business impact, and need no hand-holding.
           </p>
         </div>
         <div class="timeline">
